@@ -1,6 +1,6 @@
-DE-Carbon maps the materials and element types in a Revit model to Environmental Product Declarations (EPD) in the German ÖKOBAUDAT database and reports embodied carbon (GWP, kg CO₂ eq) for every item.
-One-time setup
+**DE-Carbon maps the materials and element types in a Revit model to Environmental Product Declarations (EPD) in the German ÖKOBAUDAT database and reports embodied carbon (GWP, kg CO₂ eq) for every item.**
 
+One-time setup
 
 
 Install DE-Carbon from the Autodesk App Store and start Revit 2027.
